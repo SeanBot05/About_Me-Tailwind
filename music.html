@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music | The Archive</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="player.js"></script>
+</head>
+<body class="selection:bg-white selection:text-black bg-black">
+
+    <nav class="fixed top-0 w-full z-50 border-b border-white/10 bg-black/90 backdrop-blur-md">
+        <div class="px-8 py-8 flex justify-between items-center relative z-20">
+            <a href="index.html" class="text-2xl font-bold tracking-tighter uppercase font-serif italic">Archive.</a>
+            <div class="hidden md:flex gap-10 text-[10px] uppercase tracking-[0.4em] font-bold">
+                <a href="passions.html" class="text-white/60 hover:text-white transition-colors underline-offset-8 hover:underline">Passions</a>
+                <a href="music.html" class="text-white hover:text-white transition-colors underline-offset-8 underline">Music</a>
+                <a href="places.html" class="text-white/60 hover:text-white transition-colors underline-offset-8 hover:underline">Places</a>
+                <a href="bucketlist.html" class="text-white/60 hover:text-white transition-colors underline-offset-8 hover:underline">Bucket</a>
+            </div>
+            <button onclick="document.getElementById('mobile-menu-music').classList.toggle('hidden');" class="md:hidden text-white/60 hover:text-white transition-colors focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+        <div id="mobile-menu-music" class="hidden md:hidden absolute top-full left-0 w-full bg-black/95 backdrop-blur-xl border-b border-white/10 flex flex-col py-8 px-8 gap-6 text-[10px] uppercase tracking-[0.4em] font-bold shadow-2xl">
+            <a href="passions.html" class="block text-white hover:text-white transition-colors">Passions</a>
+            <a href="music.html" class="block text-white hover:text-white transition-colors">Music</a>
+            <a href="places.html" class="block text-white hover:text-white transition-colors">Places</a>
+            <a href="bucketlist.html" class="block text-white hover:text-white transition-colors">Bucket</a>
+        </div>
+    </nav>
+
+    <main class="max-w-4xl mx-auto px-8 pt-40 pb-20 space-y-20">
+        
+        <section class="fade-in">
+            <span class="text-[10px] uppercase tracking-[0.6em] text-white/40 mb-6 block">02 // Auditory</span>
+            <h1 class="font-serif text-7xl md:text-[9vw] leading-[0.9] tracking-tighter italic mb-10">
+                Music.
+            </h1>
+            <p class="text-xl text-white/70 font-light leading-relaxed border-l-2 border-white/20 pl-8">
+                A deep dive into modern sound, from vocal-heavy tracks to heavy bass.
+            </p>
+        </section>
+
+        <section class="space-y-4">
+            <div onclick="openMusicModal('track-1')" class="group flex items-center justify-between p-6 md:p-10 bg-white/5 border border-white/10 rounded-2xl hover:bg-white hover:text-black transition-all duration-700 cursor-pointer">
+                <div class="flex items-center gap-8">
+                    <span class="text-[10px] font-bold uppercase tracking-widest opacity-40 group-hover:opacity-100">01</span>
+                    <div>
+                        <h4 class="text-3xl font-bold tracking-tighter uppercase italic mb-1">I'm Scared I'll Never Sleep Again</h4>
+                        <p class="text-[10px] uppercase tracking-[0.2em] opacity-60">5 Seconds of Summer</p>
+                    </div>
+                </div>
+                <div class="w-10 h-10 border border-white/20 rounded-full flex items-center justify-center group-hover:border-black group-hover:bg-black group-hover:text-white transition-all">▶</div>
+            </div>
+
+            <div onclick="openMusicModal('track-2')" class="group flex items-center justify-between p-6 md:p-10 bg-white/5 border border-white/10 rounded-2xl hover:bg-white hover:text-black transition-all duration-700 cursor-pointer">
+                <div class="flex items-center gap-8">
+                    <span class="text-[10px] font-bold uppercase tracking-widest opacity-40 group-hover:opacity-100">02</span>
+                    <div>
+                        <h4 class="text-3xl font-bold tracking-tighter uppercase italic mb-1">Super Far</h4>
+                        <p class="text-[10px] uppercase tracking-[0.2em] opacity-60">LANY</p>
+                    </div>
+                </div>
+                <div class="w-10 h-10 border border-white/20 rounded-full flex items-center justify-center group-hover:border-black group-hover:bg-black group-hover:text-white transition-all">▶</div>
+            </div>
+
+            <div onclick="openMusicModal('track-3')" class="group flex items-center justify-between p-6 md:p-10 bg-white/5 border border-white/10 rounded-2xl hover:bg-white hover:text-black transition-all duration-700 cursor-pointer">
+                <div class="flex items-center gap-8">
+                    <span class="text-[10px] font-bold uppercase tracking-widest opacity-40 group-hover:opacity-100">03</span>
+                    <div>
+                        <h4 class="text-3xl font-bold tracking-tighter uppercase italic mb-1">How Sweet</h4>
+                        <p class="text-[10px] uppercase tracking-[0.2em] opacity-60">NewJeans</p>
+                    </div>
+                </div>
+                <div class="w-10 h-10 border border-white/20 rounded-full flex items-center justify-center group-hover:border-black group-hover:bg-black group-hover:text-white transition-all">▶</div>
+            </div>
+
+            <div onclick="openMusicModal('track-4')" class="group flex items-center justify-between p-6 md:p-10 bg-white/5 border border-white/10 rounded-2xl hover:bg-white hover:text-black transition-all duration-700 cursor-pointer">
+                <div class="flex items-center gap-8">
+                    <span class="text-[10px] font-bold uppercase tracking-widest opacity-40 group-hover:opacity-100">04</span>
+                    <div>
+                        <h4 class="text-3xl font-bold tracking-tighter uppercase italic mb-1">About You</h4>
+                        <p class="text-[10px] uppercase tracking-[0.2em] opacity-60">The 1975</p>
+                    </div>
+                </div>
+                <div class="w-10 h-10 border border-white/20 rounded-full flex items-center justify-center group-hover:border-black group-hover:bg-black group-hover:text-white transition-all">▶</div>
+            </div>
+            
+            <div onclick="openMusicModal('track-5')" class="group flex items-center justify-between p-6 md:p-10 bg-white/5 border border-white/10 rounded-2xl hover:bg-white hover:text-black transition-all duration-700 cursor-pointer">
+                <div class="flex items-center gap-8">
+                    <span class="text-[10px] font-bold uppercase tracking-widest opacity-40 group-hover:opacity-100">05</span>
+                    <div>
+                        <h4 class="text-3xl font-bold tracking-tighter uppercase italic mb-1">Different</h4>
+                        <p class="text-[10px] uppercase tracking-[0.2em] opacity-60">LE SSERAFIM</p>
+                    </div>
+                </div>
+                <div class="w-10 h-10 border border-white/20 rounded-full flex items-center justify-center group-hover:border-black group-hover:bg-black group-hover:text-white transition-all">▶</div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="py-20 border-t border-white/10 text-center text-[10px] uppercase tracking-[0.8em] opacity-40">
+        Shani // 2026
+    </footer>
+
+</body>
+</html>

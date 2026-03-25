@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bucket List | The Archive</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="selection:bg-white selection:text-black bg-black">
+
+    <nav class="fixed top-0 w-full z-50 border-b border-white/10 bg-black/90 backdrop-blur-md">
+        <div class="px-8 py-8 flex justify-between items-center relative z-20">
+            <a href="index.html" class="text-2xl font-bold tracking-tighter uppercase font-serif italic">Archive.</a>
+            <div class="hidden md:flex gap-10 text-[10px] uppercase tracking-[0.4em] font-bold">
+                <a href="passions.html" class="text-white/60 hover:text-white transition-colors underline-offset-8 hover:underline">Passions</a>
+                <a href="music.html" class="text-white/60 hover:text-white transition-colors underline-offset-8 hover:underline">Music</a>
+                <a href="places.html" class="text-white/60 hover:text-white transition-colors underline-offset-8 hover:underline">Places</a>
+                <a href="bucketlist.html" class="text-white hover:text-white transition-colors underline-offset-8 underline">Bucket</a>
+            </div>
+            <button onclick="document.getElementById('mobile-menu-bucket').classList.toggle('hidden');" class="md:hidden text-white/60 hover:text-white transition-colors focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+        <div id="mobile-menu-bucket" class="hidden md:hidden absolute top-full left-0 w-full bg-black/95 backdrop-blur-xl border-b border-white/10 flex flex-col py-8 px-8 gap-6 text-[10px] uppercase tracking-[0.4em] font-bold shadow-2xl">
+            <a href="passions.html" class="block text-white hover:text-white transition-colors">Passions</a>
+            <a href="music.html" class="block text-white hover:text-white transition-colors">Music</a>
+            <a href="places.html" class="block text-white hover:text-white transition-colors">Places</a>
+            <a href="bucketlist.html" class="block text-white hover:text-white transition-colors">Bucket</a>
+        </div>
+    </nav>
+
+    <main class="max-w-4xl mx-auto px-8 pt-40 pb-20 space-y-20">
+        
+        <section class="fade-in">
+            <span class="text-[10px] uppercase tracking-[0.6em] text-white/40 mb-6 block">04 // Objectives</span>
+            <h1 class="font-serif text-7xl md:text-[9vw] leading-[0.9] tracking-tighter italic mb-10">
+                Life <br> Goals.
+            </h1>
+            <p class="text-xl text-white/70 font-light leading-relaxed border-l-2 border-white/20 pl-8">
+                A roadmap of my personal milestones, projects, and future goals.
+            </p>
+        </section>
+
+        <section class="space-y-4">
+            <label class="flex items-center gap-8 p-8 bg-neutral-950 border border-white/10 rounded-2xl cursor-pointer hover:border-white transition-all duration-500 group has-[:checked]:opacity-40 has-[:checked]:border-white/5">
+                <input type="checkbox" class="peer glow-check">
+                <span class="text-2xl font-light text-white/80 transition-all duration-500 group-hover:text-white peer-checked:line-through peer-checked:text-white/40">Travel to places around the world</span>
+            </label>
+            <label class="flex items-center gap-8 p-8 bg-neutral-950 border border-white/10 rounded-2xl cursor-pointer hover:border-white transition-all duration-500 group has-[:checked]:opacity-40 has-[:checked]:border-white/5">
+                <input type="checkbox" class="peer glow-check">
+                <span class="text-2xl font-light text-white/80 transition-all duration-500 group-hover:text-white peer-checked:line-through peer-checked:text-white/40">Finish my studies and get a good career</span>
+            </label>
+            <label class="flex items-center gap-8 p-8 bg-neutral-950 border border-white/10 rounded-2xl cursor-pointer hover:border-white transition-all duration-500 group has-[:checked]:opacity-40 has-[:checked]:border-white/5">
+                <input type="checkbox" class="peer glow-check">
+                <span class="text-2xl font-light text-white/80 transition-all duration-500 group-hover:text-white peer-checked:line-through peer-checked:text-white/40">Build a life and start a family</span>
+            </label>
+            <label class="flex items-center gap-8 p-8 bg-neutral-950 border border-white/10 rounded-2xl cursor-pointer hover:border-white transition-all duration-500 group has-[:checked]:opacity-40 has-[:checked]:border-white/5">
+                <input type="checkbox" class="peer glow-check">
+                <span class="text-2xl font-light text-white/80 transition-all duration-500 group-hover:text-white peer-checked:line-through peer-checked:text-white/40">Have a comfortable and lasting home</span>
+            </label>
+            <label class="flex items-center gap-8 p-8 bg-neutral-950 border border-white/10 rounded-2xl cursor-pointer hover:border-white transition-all duration-500 group has-[:checked]:opacity-40 has-[:checked]:border-white/5">
+                <input type="checkbox" class="peer glow-check">
+                <span class="text-2xl font-light text-white/80 transition-all duration-500 group-hover:text-white peer-checked:line-through peer-checked:text-white/40">Live a full life and die happy (verified by my children)</span>
+            </label>
+        </section>
+
+    </main>
+
+    <footer class="py-20 border-t border-white/10 text-center text-[10px] uppercase tracking-[0.8em] opacity-40">
+        Shani // 2026
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Places | The Archive</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700&family=Instrument+Serif:ital@0;1&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="selection:bg-white selection:text-black bg-black">
+
+    <nav class="fixed top-0 w-full z-50 border-b border-white/10 bg-black/90 backdrop-blur-md">
+        <div class="px-8 py-8 flex justify-between items-center relative z-20">
+            <a href="index.html" class="text-2xl font-bold tracking-tighter uppercase font-serif italic">Archive.</a>
+            <div class="hidden md:flex gap-10 text-[10px] uppercase tracking-[0.4em] font-bold">
+                <a href="passions.html" class="text-white/60 hover:text-white transition-colors underline-offset-8 hover:underline">Passions</a>
+                <a href="music.html" class="text-white/60 hover:text-white transition-colors underline-offset-8 hover:underline">Music</a>
+                <a href="places.html" class="text-white hover:text-white transition-colors underline-offset-8 underline">Places</a>
+                <a href="bucketlist.html" class="text-white/60 hover:text-white transition-colors underline-offset-8 hover:underline">Bucket</a>
+            </div>
+            <button onclick="document.getElementById('mobile-menu-places').classList.toggle('hidden');" class="md:hidden text-white/60 hover:text-white transition-colors focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+        <div id="mobile-menu-places" class="hidden md:hidden absolute top-full left-0 w-full bg-black/95 backdrop-blur-xl border-b border-white/10 flex flex-col py-8 px-8 gap-6 text-[10px] uppercase tracking-[0.4em] font-bold shadow-2xl">
+            <a href="passions.html" class="block text-white hover:text-white transition-colors">Passions</a>
+            <a href="music.html" class="block text-white hover:text-white transition-colors">Music</a>
+            <a href="places.html" class="block text-white hover:text-white transition-colors">Places</a>
+            <a href="bucketlist.html" class="block text-white hover:text-white transition-colors">Bucket</a>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-8 pt-40 pb-20 space-y-20">
+
+        <section class="fade-in max-w-3xl mb-20">
+            <span class="text-[10px] uppercase tracking-[0.6em] text-white/40 mb-6 block">03 // Latitude</span>
+            <h1 class="font-serif text-7xl md:text-[9vw] leading-[0.9] tracking-tighter italic mb-10">
+                Future <br> Coordinates.
+            </h1>
+            <p class="text-xl text-white/70 font-light leading-relaxed border-l-2 border-white/20 pl-8">
+                Scouting the unique aesthetics and street styles of cities worldwide.
+            </p>
+        </section>
+
+        <section class="space-y-10">
+            <div class="group relative h-[70vh] w-full overflow-hidden rounded-3xl border border-white/10">
+                <img src="https://images.unsplash.com/photo-1549144511-f099e773c147?q=80&w=1600&auto=format&fit=crop"
+                    class="w-full h-full object-cover color-reveal grayscale group-hover:grayscale-0" alt="Paris">
+                <div
+                    class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-12 transition-all duration-500">
+                    <p class="text-[10px] font-bold uppercase tracking-[0.4em] text-white/60 mb-2">48.8566° N, 2.3522° E
+                    </p>
+                    <h2 class="font-serif text-6xl italic">Paris, FR</h2>
+                </div>
+            </div>
+
+            <div class="group relative h-[70vh] w-full overflow-hidden rounded-3xl border border-white/10">
+                <img src="https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?q=80&w=1600&auto=format&fit=crop"
+                    class="w-full h-full object-cover color-reveal grayscale group-hover:grayscale-0" alt="Kyoto">
+                <div
+                    class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-12 transition-all duration-500">
+                    <p class="text-[10px] font-bold uppercase tracking-[0.4em] text-white/60 mb-2">35.0116° N, 135.7681°
+                        E</p>
+                    <h2 class="font-serif text-6xl italic">Kyoto, JP</h2>
+                </div>
+            </div>
+
+            <div class="group relative h-[70vh] w-full overflow-hidden rounded-3xl border border-white/10">
+                <img src="Norway.webp" class="w-full h-full object-cover color-reveal grayscale group-hover:grayscale-0"
+                    alt="Tromsø">
+                <div
+                    class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-12 transition-all duration-500">
+                    <p class="text-[10px] font-bold uppercase tracking-[0.4em] text-white/60 mb-2">69.6492° N, 18.9553°
+                        E</p>
+                    <h2 class="font-serif text-6xl italic">Tromsø, NO</h2>
+                </div>
+            </div>
+
+            <div class="group relative h-[70vh] w-full overflow-hidden rounded-3xl border border-white/10">
+                <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?q=80&w=1600&auto=format&fit=crop"
+                    class="w-full h-full object-cover color-reveal grayscale group-hover:grayscale-0" alt="Rome">
+                <div
+                    class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-12 transition-all duration-500">
+                    <p class="text-[10px] font-bold uppercase tracking-[0.4em] text-white/60 mb-2">41.9028° N, 12.4964°
+                        E</p>
+                    <h2 class="font-serif text-6xl italic">Rome, IT</h2>
+                </div>
+            </div>
+
+            <div class="group relative h-[70vh] w-full overflow-hidden rounded-3xl border border-white/10">
+                <img src="Spain.webp"
+                    class="w-full h-full object-cover color-reveal grayscale group-hover:grayscale-0" alt="Barcelona">
+                <div
+                    class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-12 transition-all duration-500">
+                    <p class="text-[10px] font-bold uppercase tracking-[0.4em] text-white/60 mb-2">41.3851° N, 2.1734° E
+                    </p>
+                    <h2 class="font-serif text-6xl italic">Barcelona, ES</h2>
+                </div>
+            </div>
+
+            <div class="group relative h-[70vh] w-full overflow-hidden rounded-3xl border border-white/10">
+                <img src="https://images.unsplash.com/photo-1601581875309-fafbf2d3ed3a?q=80&w=1600&auto=format&fit=crop"
+                    class="w-full h-full object-cover color-reveal grayscale group-hover:grayscale-0" alt="Crete">
+                <div
+                    class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-12 transition-all duration-500">
+                    <p class="text-[10px] font-bold uppercase tracking-[0.4em] text-white/60 mb-2">35.2401° N, 24.8093°
+                        E</p>
+                    <h2 class="font-serif text-6xl italic">Crete, GR</h2>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="py-20 border-t border-white/10 text-center text-[10px] uppercase tracking-[0.8em] opacity-40">
+        Shani // 2026
+    </footer>
+
+</body>
+
+</html>

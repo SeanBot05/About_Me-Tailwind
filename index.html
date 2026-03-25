@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Archive</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="player.js"></script>
+</head>
+<body class="selection:bg-white selection:text-black">
+
+    <nav class="fixed top-0 w-full z-50 border-b border-white/10 bg-black/90 backdrop-blur-md">
+        <div class="px-8 py-8 flex justify-between items-center relative z-20">
+            <a href="index.html" class="text-2xl font-bold tracking-tighter uppercase font-serif italic">Archive.</a>
+            <div class="hidden md:flex gap-10 text-[10px] uppercase tracking-[0.4em] font-bold">
+                <a href="passions.html" class="text-white/60 hover:text-white transition-colors underline-offset-8 hover:underline">Passions</a>
+                <a href="music.html" class="text-white/60 hover:text-white transition-colors underline-offset-8 hover:underline">Music</a>
+                <a href="places.html" class="text-white/60 hover:text-white transition-colors underline-offset-8 hover:underline">Places</a>
+                <a href="bucketlist.html" class="text-white/60 hover:text-white transition-colors underline-offset-8 hover:underline">Bucket</a>
+            </div>
+            <button onclick="document.getElementById('mobile-menu').classList.toggle('hidden');" class="md:hidden text-white/60 hover:text-white transition-colors focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full bg-black/95 backdrop-blur-xl border-b border-white/10 flex flex-col py-8 px-8 gap-6 text-[10px] uppercase tracking-[0.4em] font-bold shadow-2xl">
+            <a href="passions.html" class="block text-white hover:text-white transition-colors">Passions</a>
+            <a href="music.html" class="block text-white hover:text-white transition-colors">Music</a>
+            <a href="places.html" class="block text-white hover:text-white transition-colors">Places</a>
+            <a href="bucketlist.html" class="block text-white hover:text-white transition-colors">Bucket</a>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-8 pt-40 pb-20 space-y-48">
+        
+        <section class="fade-in">
+            <span class="text-[10px] uppercase tracking-[0.6em] text-white/40 mb-6 block">Volume 2026 // 001</span>
+            <h1 class="font-serif text-7xl md:text-[11vw] leading-[0.9] tracking-tighter italic mb-10">
+                Shani <br> Archive.
+            </h1>
+            <p class="max-w-md text-lg text-white/70 font-light leading-relaxed border-l-2 border-white/20 pl-8">
+                A collection of things I love, just a central spot for the things I don't want to forget.
+            </p>
+        </section>
+
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-px bg-white/10 border border-white/10 rounded-3xl overflow-hidden shadow-2xl relative">
+            <a href="passions.html" class="bg-black p-16 hover:bg-neutral-900 transition-all duration-500 group flex flex-col justify-center relative">
+                <span class="text-[10px] text-white/40 uppercase tracking-widest block mb-4">01 // Pursuit</span>
+                <h3 id="carousel-title" class="text-4xl font-serif italic mb-4 group-hover:pl-4 transition-all duration-200 min-h-[80px] opacity-100 flex items-center">Computer Science</h3>
+                <p id="carousel-desc" class="text-white/60 leading-relaxed transition-opacity duration-200 min-h-[80px] opacity-100">Engineering efficient systems, writing scalable code, and exploring seamless user experiences.</p>
+                <div class="mt-10 inline-block self-start text-[9px] uppercase tracking-widest border border-white/20 px-6 py-2 rounded-full group-hover:bg-white group-hover:text-black transition">Explore Detail</div>
+            </a>
+            <div class="group relative overflow-hidden bg-neutral-900 min-h-[300px] h-full">
+                <img src="https://images.unsplash.com/photo-1605379399642-870262d3d051?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover invisible" alt="Spacer">
+                
+                <img id="carousel-img-0" src="https://images.unsplash.com/photo-1605379399642-870262d3d051?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover color-reveal absolute inset-0 transition-opacity duration-1000 opacity-100" alt="Computer Science">
+                <img id="carousel-img-1" src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover color-reveal absolute inset-0 transition-opacity duration-1000 opacity-0" alt="Cyber Security">
+                <img id="carousel-img-2" src="taekwondo.png" class="w-full h-full object-cover color-reveal absolute inset-0 transition-opacity duration-1000 opacity-0" alt="Taekwondo">
+                
+                <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex gap-3 z-10 transition-all">
+                    <div id="dot-0" class="w-2 h-2 rounded-full bg-white transition-all duration-500 shadow-[0_0_10px_rgba(255,255,255,0.8)] scale-125"></div>
+                    <div id="dot-1" class="w-2 h-2 rounded-full bg-white/30 transition-all duration-500"></div>
+                    <div id="dot-2" class="w-2 h-2 rounded-full bg-white/30 transition-all duration-500"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 border-y border-white/10">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+                <h2 class="text-6xl font-serif italic">Music</h2>
+                <a href="music.html" class="text-[10px] uppercase tracking-[0.3em] font-bold text-white/40 hover:text-white transition">Full Discography →</a>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div onclick="openMusicModal('track-1')" class="flex items-center justify-between p-8 bg-white/5 rounded-2xl hover:bg-white hover:text-black transition-all duration-700 cursor-pointer group">
+                    <div>
+                        <p class="text-[10px] uppercase tracking-widest opacity-40 mb-1">Track 01</p>
+                        <h4 class="text-2xl font-bold tracking-tighter uppercase italic">I'm Scared I'll Never Sleep Again</h4>
+                    </div>
+                    <span class="font-serif italic text-xl opacity-60 group-hover:opacity-100">5 Seconds of Summer</span>
+                </div>
+                <div onclick="openMusicModal('track-2')" class="flex items-center justify-between p-8 bg-white/5 rounded-2xl hover:bg-white hover:text-black transition-all duration-700 cursor-pointer group">
+                    <div>
+                        <p class="text-[10px] uppercase tracking-widest opacity-40 mb-1">Track 02</p>
+                        <h4 class="text-2xl font-bold tracking-tighter uppercase italic">Super Far</h4>
+                    </div>
+                    <span class="font-serif italic text-xl opacity-60 group-hover:opacity-100">LANY</span>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="mb-16">
+                <h2 class="text-[10px] uppercase tracking-[1em] text-white/30 mb-4">Places</h2>
+                <h3 class="text-6xl font-serif italic">Future Coordinates</h3>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <a href="places.html" class="group relative h-[450px] overflow-hidden rounded-3xl border border-white/10">
+                    <img src="https://images.unsplash.com/photo-1549144511-f099e773c147?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover color-reveal">
+                    <div class="absolute bottom-0 p-8 w-full bg-gradient-to-t from-black to-transparent">
+                        <p class="font-serif italic text-3xl">Paris, FR</p>
+                    </div>
+                </a>
+                <a href="places.html" class="group relative h-[450px] overflow-hidden rounded-3xl border border-white/10">
+                    <img src="https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover color-reveal">
+                    <div class="absolute bottom-0 p-8 w-full bg-gradient-to-t from-black to-transparent">
+                        <p class="font-serif italic text-3xl">Kyoto, JP</p>
+                    </div>
+                </a>
+                <a href="places.html" class="group relative h-[450px] overflow-hidden rounded-3xl border border-white/10">
+                    <img src="Norway.webp" class="w-full h-full object-cover color-reveal">
+                    <div class="absolute bottom-0 p-8 w-full bg-gradient-to-t from-black to-transparent">
+                        <p class="font-serif italic text-3xl">Tromsø, NO</p>
+                    </div>
+                </a>
+                <a href="places.html" class="group relative h-[450px] overflow-hidden rounded-3xl border border-white/10">
+                    <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover color-reveal">
+                    <div class="absolute bottom-0 p-8 w-full bg-gradient-to-t from-black to-transparent">
+                        <p class="font-serif italic text-3xl">Rome, IT</p>
+                    </div>
+                </a>
+                <a href="places.html" class="group relative h-[450px] overflow-hidden rounded-3xl border border-white/10">
+                    <img src="Spain.webp" class="w-full h-full object-cover color-reveal">
+                    <div class="absolute bottom-0 p-8 w-full bg-gradient-to-t from-black to-transparent">
+                        <p class="font-serif italic text-3xl">Barcelona, ES</p>
+                    </div>
+                </a>
+                <a href="places.html" class="group relative h-[450px] overflow-hidden rounded-3xl border border-white/10">
+                    <img src="https://images.unsplash.com/photo-1601581875309-fafbf2d3ed3a?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover color-reveal">
+                    <div class="absolute bottom-0 p-8 w-full bg-gradient-to-t from-black to-transparent">
+                        <p class="font-serif italic text-3xl">Crete, GR</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section class="max-w-2xl mx-auto py-20">
+            <h2 class="text-center font-serif italic text-5xl mb-20 leading-tight">Objectives <br> <span class="text-white/30">Checklist</span></h2>
+            <div class="space-y-4">
+                <label class="flex items-center gap-8 p-8 bg-neutral-950 border border-white/10 rounded-2xl cursor-pointer hover:border-white transition-all duration-500 group has-[:checked]:opacity-40 has-[:checked]:border-white/5">
+                    <input type="checkbox" class="peer glow-check">
+                    <span class="text-xl font-light text-white/80 transition-all duration-500 group-hover:text-white peer-checked:line-through peer-checked:text-white/40">Travel to places around the world</span>
+                </label>
+                <label class="flex items-center gap-8 p-8 bg-neutral-950 border border-white/10 rounded-2xl cursor-pointer hover:border-white transition-all duration-500 group has-[:checked]:opacity-40 has-[:checked]:border-white/5">
+                    <input type="checkbox" class="peer glow-check">
+                    <span class="text-xl font-light text-white/80 transition-all duration-500 group-hover:text-white peer-checked:line-through peer-checked:text-white/40">Finish my studies and get a good career</span>
+                </label>
+                <label class="flex items-center gap-8 p-8 bg-neutral-950 border border-white/10 rounded-2xl cursor-pointer hover:border-white transition-all duration-500 group has-[:checked]:opacity-40 has-[:checked]:border-white/5">
+                    <input type="checkbox" class="peer glow-check">
+                    <span class="text-xl font-light text-white/80 transition-all duration-500 group-hover:text-white peer-checked:line-through peer-checked:text-white/40">Build a life and start a family</span>
+                </label>
+            </div>
+            <div class="mt-16 text-center">
+                <a href="bucketlist.html" class="text-[10px] font-bold uppercase tracking-[0.4em] bg-white text-black px-12 py-5 rounded-full hover:scale-105 transition duration-500">Life Goals</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="py-20 border-t border-white/10 text-center text-[10px] uppercase tracking-[0.8em] opacity-40">
+        Shani // 2026
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const passions = [
+                {
+                    title: "Computer Science",
+                    desc: "Engineering efficient systems, writing scalable code, and exploring seamless user experiences."
+                },
+                {
+                    title: "Cyber Security",
+                    desc: "Analyzing network vulnerabilities and exploring ethical frameworks of modern digital defense."
+                },
+                {
+                    title: "Taekwondo",
+                    desc: "Cultivating mental fortitude, flexibility, and speed. A relentless pursuit of martial discipline."
+                }
+            ];
+
+            let currentIndex = 0;
+            const titleEl = document.getElementById('carousel-title');
+            const descEl = document.getElementById('carousel-desc');
+
+            setInterval(() => {
+                titleEl.classList.remove('opacity-100');
+                titleEl.classList.add('opacity-0');
+                descEl.classList.remove('opacity-100');
+                descEl.classList.add('opacity-0');
+                
+                document.getElementById(`carousel-img-${currentIndex}`).classList.remove('opacity-100');
+                document.getElementById(`carousel-img-${currentIndex}`).classList.add('opacity-0');
+                document.getElementById(`dot-${currentIndex}`).classList.remove('bg-white', 'shadow-[0_0_10px_rgba(255,255,255,0.8)]', 'scale-125');
+                document.getElementById(`dot-${currentIndex}`).classList.add('bg-white/30');
+
+                currentIndex = (currentIndex + 1) % passions.length;
+
+                setTimeout(() => {
+                    titleEl.innerText = passions[currentIndex].title;
+                    descEl.innerText = passions[currentIndex].desc;
+                    
+                    titleEl.classList.remove('opacity-0');
+                    titleEl.classList.add('opacity-100');
+                    descEl.classList.remove('opacity-0');
+                    descEl.classList.add('opacity-100');
+                    
+                    document.getElementById(`carousel-img-${currentIndex}`).classList.remove('opacity-0');
+                    document.getElementById(`carousel-img-${currentIndex}`).classList.add('opacity-100');
+                    document.getElementById(`dot-${currentIndex}`).classList.remove('bg-white/30');
+                    document.getElementById(`dot-${currentIndex}`).classList.add('bg-white', 'shadow-[0_0_10px_rgba(255,255,255,0.8)]', 'scale-125');
+                }, 500);
+            }, 4000);
+        });
+    </script>
+</body>
+</html>
