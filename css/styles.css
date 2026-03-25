@@ -6,7 +6,6 @@ body {
 }
 .font-serif { font-family: 'Instrument Serif', serif; }
 
-/* Smooth reveal for content visibility */
 .fade-in {
     animation: fadeIn 1s ease-out forwards;
 }
@@ -15,7 +14,6 @@ body {
     to { opacity: 1; transform: translateY(0); }
 }
 
-/* Custom Checkbox with Glow */
 .glow-check {
     appearance: none;
     width: 22px;
@@ -31,7 +29,6 @@ body {
     box-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
 }
 
-/* Image Color Transition */
 .color-reveal {
     filter: grayscale(100%) brightness(60%);
     transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
@@ -41,11 +38,35 @@ body {
     transform: scale(1.05);
 }
 
-/* Music Player Animation */
 @keyframes spin-slow {
     from { transform: rotate(0deg); }
     to { transform: rotate(360deg); }
 }
 .playing-record {
     animation: spin-slow 15s linear infinite;
+}
+
+@keyframes slideOpacities {
+    0%, 25% { opacity: 1; visibility: visible; }
+    33%, 92% { opacity: 0; visibility: hidden; }
+    100% { opacity: 1; visibility: visible; }
+}
+@keyframes slideDots {
+    0%, 25% { background-color: rgb(255 255 255); box-shadow: 0 0 10px rgba(255,255,255,0.8); transform: scale(1.25); }
+    33%, 92% { background-color: rgb(255 255 255 / 0.3); box-shadow: none; transform: scale(1); }
+    100% { background-color: rgb(255 255 255); box-shadow: 0 0 10px rgba(255,255,255,0.8); transform: scale(1.25); }
+}
+.animate-slide-1 { animation: slideOpacities 12s infinite; }
+.animate-slide-2 { animation: slideOpacities 12s infinite 4s; }
+.animate-slide-3 { animation: slideOpacities 12s infinite 8s; }
+.animate-dot-1 { animation: slideDots 12s infinite; }
+.animate-dot-2 { animation: slideDots 12s infinite 4s; }
+.animate-dot-3 { animation: slideDots 12s infinite 8s; }
+
+.modal-target:target {
+    opacity: 1;
+    pointer-events: auto;
+}
+.modal-target:target > div {
+    transform: scale(1);
 }

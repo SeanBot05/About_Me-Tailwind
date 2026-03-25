@@ -6,8 +6,7 @@
     <title>The Archive</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-    <script src="player.js"></script>
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body class="selection:bg-white selection:text-black">
 
@@ -18,19 +17,20 @@
                 <a href="passions.html" class="text-white/60 hover:text-white transition-colors underline-offset-8 hover:underline">Passions</a>
                 <a href="music.html" class="text-white/60 hover:text-white transition-colors underline-offset-8 hover:underline">Music</a>
                 <a href="places.html" class="text-white/60 hover:text-white transition-colors underline-offset-8 hover:underline">Places</a>
-                <a href="bucketlist.html" class="text-white/60 hover:text-white transition-colors underline-offset-8 hover:underline">Bucket</a>
+                <a href="bucketlist.html" class="text-white/60 hover:text-white transition-colors underline-offset-8 hover:underline">Goals</a>
             </div>
-            <button onclick="document.getElementById('mobile-menu').classList.toggle('hidden');" class="md:hidden text-white/60 hover:text-white transition-colors focus:outline-none">
+            <label for="mobile-menu-toggle" class="md:hidden text-white/60 hover:text-white transition-colors focus:outline-none cursor-pointer">
                 <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" />
                 </svg>
-            </button>
+            </label>
         </div>
-        <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full bg-black/95 backdrop-blur-xl border-b border-white/10 flex flex-col py-8 px-8 gap-6 text-[10px] uppercase tracking-[0.4em] font-bold shadow-2xl">
+        <input type="checkbox" id="mobile-menu-toggle" class="peer hidden">
+        <div id="mobile-menu" class="hidden peer-checked:flex peer-checked:md:hidden absolute top-full left-0 w-full bg-black/95 backdrop-blur-xl border-b border-white/10 flex-col py-8 px-8 gap-6 text-[10px] uppercase tracking-[0.4em] font-bold shadow-2xl">
             <a href="passions.html" class="block text-white hover:text-white transition-colors">Passions</a>
             <a href="music.html" class="block text-white hover:text-white transition-colors">Music</a>
             <a href="places.html" class="block text-white hover:text-white transition-colors">Places</a>
-            <a href="bucketlist.html" class="block text-white hover:text-white transition-colors">Bucket</a>
+            <a href="bucketlist.html" class="block text-white hover:text-white transition-colors">Goals</a>
         </div>
     </nav>
 
@@ -47,23 +47,37 @@
         </section>
 
         <section class="grid grid-cols-1 md:grid-cols-2 gap-px bg-white/10 border border-white/10 rounded-3xl overflow-hidden shadow-2xl relative">
-            <a href="passions.html" class="bg-black p-16 hover:bg-neutral-900 transition-all duration-500 group flex flex-col justify-center relative">
-                <span class="text-[10px] text-white/40 uppercase tracking-widest block mb-4">01 // Pursuit</span>
-                <h3 id="carousel-title" class="text-4xl font-serif italic mb-4 group-hover:pl-4 transition-all duration-200 min-h-[80px] opacity-100 flex items-center">Computer Science</h3>
-                <p id="carousel-desc" class="text-white/60 leading-relaxed transition-opacity duration-200 min-h-[80px] opacity-100">Engineering efficient systems, writing scalable code, and exploring seamless user experiences.</p>
-                <div class="mt-10 inline-block self-start text-[9px] uppercase tracking-widest border border-white/20 px-6 py-2 rounded-full group-hover:bg-white group-hover:text-black transition">Explore Detail</div>
+            <a href="passions.html" class="bg-black hover:bg-neutral-900 transition-all duration-500 group relative grid">
+                <div class="p-16 flex flex-col justify-center col-start-1 row-start-1 h-full animate-slide-1">
+                    <span class="text-[10px] text-white/40 uppercase tracking-widest block mb-4">01 // Pursuit</span>
+                    <h3 class="text-4xl font-serif italic mb-4 group-hover:pl-4 transition-all duration-200 min-h-[80px] flex items-center">Computer Science</h3>
+                    <p class="text-white/60 leading-relaxed transition-opacity duration-200 min-h-[80px]">Engineering efficient systems, writing scalable code, and exploring seamless user experiences.</p>
+                    <div class="mt-10 inline-block self-start text-[9px] uppercase tracking-widest border border-white/20 px-6 py-2 rounded-full group-hover:bg-white group-hover:text-black transition">Explore Detail</div>
+                </div>
+                <div class="p-16 flex flex-col justify-center col-start-1 row-start-1 h-full animate-slide-2 pointer-events-none opacity-0">
+                    <span class="text-[10px] text-white/40 uppercase tracking-widest block mb-4">02 // Pursuit</span>
+                    <h3 class="text-4xl font-serif italic mb-4 group-hover:pl-4 transition-all duration-200 min-h-[80px] flex items-center">Cyber Security</h3>
+                    <p class="text-white/60 leading-relaxed transition-opacity duration-200 min-h-[80px]">Analyzing network vulnerabilities and exploring ethical frameworks of modern digital defense.</p>
+                    <div class="mt-10 inline-block self-start text-[9px] uppercase tracking-widest border border-white/20 px-6 py-2 rounded-full group-hover:bg-white group-hover:text-black transition">Explore Detail</div>
+                </div>
+                <div class="p-16 flex flex-col justify-center col-start-1 row-start-1 h-full animate-slide-3 pointer-events-none opacity-0">
+                    <span class="text-[10px] text-white/40 uppercase tracking-widest block mb-4">03 // Pursuit</span>
+                    <h3 class="text-4xl font-serif italic mb-4 group-hover:pl-4 transition-all duration-200 min-h-[80px] flex items-center">Taekwondo</h3>
+                    <p class="text-white/60 leading-relaxed transition-opacity duration-200 min-h-[80px]">Cultivating mental fortitude, flexibility, and speed. A relentless pursuit of martial discipline.</p>
+                    <div class="mt-10 inline-block self-start text-[9px] uppercase tracking-widest border border-white/20 px-6 py-2 rounded-full group-hover:bg-white group-hover:text-black transition">Explore Detail</div>
+                </div>
             </a>
-            <div class="group relative overflow-hidden bg-neutral-900 min-h-[300px] h-full">
-                <img src="https://images.unsplash.com/photo-1605379399642-870262d3d051?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover invisible" alt="Spacer">
+            <div class="group relative overflow-hidden bg-neutral-900 min-h-[300px] h-full grid">
+                <img src="https://images.unsplash.com/photo-1605379399642-870262d3d051?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover invisible col-start-1 row-start-1" alt="Spacer">
                 
-                <img id="carousel-img-0" src="https://images.unsplash.com/photo-1605379399642-870262d3d051?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover color-reveal absolute inset-0 transition-opacity duration-1000 opacity-100" alt="Computer Science">
-                <img id="carousel-img-1" src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover color-reveal absolute inset-0 transition-opacity duration-1000 opacity-0" alt="Cyber Security">
-                <img id="carousel-img-2" src="taekwondo.png" class="w-full h-full object-cover color-reveal absolute inset-0 transition-opacity duration-1000 opacity-0" alt="Taekwondo">
+                <img src="https://images.unsplash.com/photo-1605379399642-870262d3d051?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover color-reveal absolute inset-0 animate-slide-1" alt="Computer Science">
+                <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover color-reveal absolute inset-0 opacity-0 animate-slide-2" alt="Cyber Security">
+                <img src="Pic/taekwondo.png" class="w-full h-full object-cover color-reveal absolute inset-0 opacity-0 animate-slide-3" alt="Taekwondo">
                 
-                <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex gap-3 z-10 transition-all">
-                    <div id="dot-0" class="w-2 h-2 rounded-full bg-white transition-all duration-500 shadow-[0_0_10px_rgba(255,255,255,0.8)] scale-125"></div>
-                    <div id="dot-1" class="w-2 h-2 rounded-full bg-white/30 transition-all duration-500"></div>
-                    <div id="dot-2" class="w-2 h-2 rounded-full bg-white/30 transition-all duration-500"></div>
+                <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex gap-3 z-10 pointer-events-none">
+                    <div class="w-2 h-2 rounded-full bg-white transition-all duration-500 animate-dot-1"></div>
+                    <div class="w-2 h-2 rounded-full bg-white/30 transition-all duration-500 animate-dot-2"></div>
+                    <div class="w-2 h-2 rounded-full bg-white/30 transition-all duration-500 animate-dot-3"></div>
                 </div>
             </div>
         </section>
@@ -74,20 +88,20 @@
                 <a href="music.html" class="text-[10px] uppercase tracking-[0.3em] font-bold text-white/40 hover:text-white transition">Full Discography →</a>
             </div>
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
-                <div onclick="openMusicModal('track-1')" class="flex items-center justify-between p-8 bg-white/5 rounded-2xl hover:bg-white hover:text-black transition-all duration-700 cursor-pointer group">
+                <a href="#modal-track-1" class="flex items-center justify-between p-8 bg-white/5 rounded-2xl hover:bg-white hover:text-black transition-all duration-700 cursor-pointer group">
                     <div>
                         <p class="text-[10px] uppercase tracking-widest opacity-40 mb-1">Track 01</p>
                         <h4 class="text-2xl font-bold tracking-tighter uppercase italic">I'm Scared I'll Never Sleep Again</h4>
                     </div>
                     <span class="font-serif italic text-xl opacity-60 group-hover:opacity-100">5 Seconds of Summer</span>
-                </div>
-                <div onclick="openMusicModal('track-2')" class="flex items-center justify-between p-8 bg-white/5 rounded-2xl hover:bg-white hover:text-black transition-all duration-700 cursor-pointer group">
+                </a>
+                <a href="#modal-track-2" class="flex items-center justify-between p-8 bg-white/5 rounded-2xl hover:bg-white hover:text-black transition-all duration-700 cursor-pointer group">
                     <div>
                         <p class="text-[10px] uppercase tracking-widest opacity-40 mb-1">Track 02</p>
                         <h4 class="text-2xl font-bold tracking-tighter uppercase italic">Super Far</h4>
                     </div>
                     <span class="font-serif italic text-xl opacity-60 group-hover:opacity-100">LANY</span>
-                </div>
+                </a>
             </div>
         </section>
 
@@ -110,7 +124,7 @@
                     </div>
                 </a>
                 <a href="places.html" class="group relative h-[450px] overflow-hidden rounded-3xl border border-white/10">
-                    <img src="Norway.webp" class="w-full h-full object-cover color-reveal">
+                    <img src="Pic/Norway.webp" class="w-full h-full object-cover color-reveal">
                     <div class="absolute bottom-0 p-8 w-full bg-gradient-to-t from-black to-transparent">
                         <p class="font-serif italic text-3xl">Tromsø, NO</p>
                     </div>
@@ -122,7 +136,7 @@
                     </div>
                 </a>
                 <a href="places.html" class="group relative h-[450px] overflow-hidden rounded-3xl border border-white/10">
-                    <img src="Spain.webp" class="w-full h-full object-cover color-reveal">
+                    <img src="Pic/Spain.webp" class="w-full h-full object-cover color-reveal">
                     <div class="absolute bottom-0 p-8 w-full bg-gradient-to-t from-black to-transparent">
                         <p class="font-serif italic text-3xl">Barcelona, ES</p>
                     </div>
@@ -163,56 +177,44 @@
         Shani // 2026
     </footer>
 
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const passions = [
-                {
-                    title: "Computer Science",
-                    desc: "Engineering efficient systems, writing scalable code, and exploring seamless user experiences."
-                },
-                {
-                    title: "Cyber Security",
-                    desc: "Analyzing network vulnerabilities and exploring ethical frameworks of modern digital defense."
-                },
-                {
-                    title: "Taekwondo",
-                    desc: "Cultivating mental fortitude, flexibility, and speed. A relentless pursuit of martial discipline."
-                }
-            ];
+    <div id="modal-track-1" class="modal-target fixed inset-0 z-[100] flex items-center justify-center bg-black/80 backdrop-blur-xl opacity-0 pointer-events-none transition-all duration-500">
+        <div class="bg-neutral-900 border border-white/10 p-8 rounded-3xl max-w-sm w-full mx-4 shadow-2xl scale-95 transition-transform duration-500">
+            <a href="#_" class="absolute top-6 right-6 text-white/50 hover:text-white transition-colors">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </a>
+            <div class="flex flex-col items-center text-center mt-4">
+                <div class="relative w-48 h-48 mb-8 rounded-full overflow-hidden shadow-[0_0_30px_rgba(255,255,255,0.1)] border border-white/20">
+                    <img src="Pic/5 Seconds of Summer.jpg" alt="Album Art" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black/20 rounded-full pointer-events-none"></div>
+                    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-8 h-8 bg-neutral-900 rounded-full border border-white/10 pointer-events-none"></div>
+                </div>
+                <h4 class="text-2xl font-bold tracking-tighter uppercase italic mb-2">I'm Scared I'll Never Sleep Again</h4>
+                <p class="text-sm uppercase tracking-widest text-white/50 mb-8">5 Seconds of Summer</p>
+                <audio src="Music/5 Seconds of Summer - I'm Scared Ill Never Sleep Again (Visualizer).mp3" controls class="w-full opacity-80 invert hue-rotate-180"></audio>
+            </div>
+        </div>
+    </div>
 
-            let currentIndex = 0;
-            const titleEl = document.getElementById('carousel-title');
-            const descEl = document.getElementById('carousel-desc');
-
-            setInterval(() => {
-                titleEl.classList.remove('opacity-100');
-                titleEl.classList.add('opacity-0');
-                descEl.classList.remove('opacity-100');
-                descEl.classList.add('opacity-0');
-                
-                document.getElementById(`carousel-img-${currentIndex}`).classList.remove('opacity-100');
-                document.getElementById(`carousel-img-${currentIndex}`).classList.add('opacity-0');
-                document.getElementById(`dot-${currentIndex}`).classList.remove('bg-white', 'shadow-[0_0_10px_rgba(255,255,255,0.8)]', 'scale-125');
-                document.getElementById(`dot-${currentIndex}`).classList.add('bg-white/30');
-
-                currentIndex = (currentIndex + 1) % passions.length;
-
-                setTimeout(() => {
-                    titleEl.innerText = passions[currentIndex].title;
-                    descEl.innerText = passions[currentIndex].desc;
-                    
-                    titleEl.classList.remove('opacity-0');
-                    titleEl.classList.add('opacity-100');
-                    descEl.classList.remove('opacity-0');
-                    descEl.classList.add('opacity-100');
-                    
-                    document.getElementById(`carousel-img-${currentIndex}`).classList.remove('opacity-0');
-                    document.getElementById(`carousel-img-${currentIndex}`).classList.add('opacity-100');
-                    document.getElementById(`dot-${currentIndex}`).classList.remove('bg-white/30');
-                    document.getElementById(`dot-${currentIndex}`).classList.add('bg-white', 'shadow-[0_0_10px_rgba(255,255,255,0.8)]', 'scale-125');
-                }, 500);
-            }, 4000);
-        });
-    </script>
+    <div id="modal-track-2" class="modal-target fixed inset-0 z-[100] flex items-center justify-center bg-black/80 backdrop-blur-xl opacity-0 pointer-events-none transition-all duration-500">
+        <div class="bg-neutral-900 border border-white/10 p-8 rounded-3xl max-w-sm w-full mx-4 shadow-2xl scale-95 transition-transform duration-500">
+            <a href="#_" class="absolute top-6 right-6 text-white/50 hover:text-white transition-colors">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </a>
+            <div class="flex flex-col items-center text-center mt-4">
+                <div class="relative w-48 h-48 mb-8 rounded-full overflow-hidden shadow-[0_0_30px_rgba(255,255,255,0.1)] border border-white/20">
+                    <img src="Pic/Lany.jpg" alt="Album Art" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black/20 rounded-full pointer-events-none"></div>
+                    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-8 h-8 bg-neutral-900 rounded-full border border-white/10 pointer-events-none"></div>
+                </div>
+                <h4 class="text-2xl font-bold tracking-tighter uppercase italic mb-2">Super Far</h4>
+                <p class="text-sm uppercase tracking-widest text-white/50 mb-8">LANY</p>
+                <audio src="Music/LANY - Super Far (Official Audio).mp3" controls class="w-full opacity-80 invert hue-rotate-180"></audio>
+            </div>
+        </div>
+    </div>
 </body>
 </html>
